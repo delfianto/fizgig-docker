@@ -33,7 +33,7 @@
     "@types/node": "^26.6.6",
     "@vitejs/plugin-vue": "^6.0.10",
     "@voidzero-dev/vite-plus-core": "1.6.0",
-    "@vue/content-mapper": "4.0.0-alpha.3",
+    "@vue/content-mapper": "4.0.0-alpha.8",
     "daisyui": "^5.7.50",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
